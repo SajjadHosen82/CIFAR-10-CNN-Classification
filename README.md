@@ -5,6 +5,7 @@ This repository contains a Convolutional Neural Network (CNN) model trained to c
 
 ## 🚀 Live Demo
 * **Hugging Face App:** [Click here to try the model](https://huggingface.co/spaces/SajjadHosen8574/CIFAR-10-CNN)
+* **App Link:** [App Link](https://huggingface.co/spaces/SajjadHosen8574/CIFAR-10-CNN/tree/main)
 
 
 ## 🧠 Dataset
